@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love Letter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="BABY3.css">
+</head>
+<body class="scissors">
+    <h1 class="monthsary-heading">Happy Monthsary Baby!</h1>
+    <div class="envelop">
+        <div class="envelop__front-paper"></div>
+        <div class="envelop__back-paper"></div>
+        <div class="envelop__up-paper js-up-paper"></div>
+        <div class="envelop__sticker js-sticker"></div>
+        <div class="envelop__false-sticker"></div>
+        <div class="envelop__content js-envelop-content">
+            <div class="love-notes">
+                <div class="note js-note">
+                    <div class="note__text">
+                        <p> Hi baby. Happy first monthsary.</p>
+                        <p>I still can't believe how one small moment of meeting you turned into someone I look for every single day. You make my days lighter, happier, and so much more meaningful.
+                        </p>
+                    </div>
+                </div>
+                <div class="note js-note">
+                    <div class="note__text">
+                        <p>Thank you for everything this month, the late-night calls, mga asaran, sa baby time natin, the moments na we just talk about random stuff. All the small things that made this month feel special.</p>
+                    </div>
+                </div>
+                <div class="note js-note">
+                    <div class="note__text">
+                        <p>And baby, thank you for staying, even when things got difficult. I didn't want to lose you, and I didn't want things to fall apart. I'm proud of us for getting through that.</p>
+                        <p>iloveyousomuch &hearts;</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Voice Player Section -->
+    <div class="voice-player-section">
+        <div class="play-instruction">Play this after reading</div>
+        <div class="voice-player">
+            <div class="player-controls">
+                <button class="play-btn" id="playBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 5V19L19 12L8 5Z" fill="#ff66b3"/>
+                    </svg>
+                </button>
+                <button class="pause-btn" id="pauseBtn" style="display: none;">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="6" y="4" width="4" height="16" fill="#ff66b3"/>
+                        <rect x="14" y="4" width="4" height="16" fill="#ff66b3"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+            <div class="time-display">
+                <span id="currentTime">0:00</span>
+                <span id="duration">1:16</span>
+            </div>
+        </div>
+        <audio id="voiceAudio" preload="metadata">
+            <source src="hello.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="BABY2.js"></script>
+    <script src="BABY4.js"></script>
+</body>
+</html>
